@@ -7,7 +7,7 @@ I enjoy building products that solve real-world problems.
 
 ### Find me on
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amin-memariani-75315357/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amin-memariani-75315357/) [![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Amin-Memariani)
 
 ---
 
@@ -26,3 +26,4 @@ pie title Programming Language & Tech Stack Distribution
     "Kotlin" : 10
     "C++" : 8
     "HTML5 / CSS3" : 7
+```
