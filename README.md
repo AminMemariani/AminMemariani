@@ -35,4 +35,5 @@ pie showData
     "Python" : 12
     "Java / Spring Boot" : 10
     "Rust" : 8
+    "Other" : 5
 ```
